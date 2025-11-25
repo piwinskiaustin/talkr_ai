@@ -1,0 +1,38 @@
+# Xcode
+build/
+*.xcbkptlist
+*.xcuserdatad
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/swiftpm/Package.resolved
+
+# Sparkle private key (should NOT be committed)
+ed_private_key.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.swp
+*~.nib
+*.tmp
+
+# Documentation (optional - remove if you want to commit these)
+# SPARKLE_SETUP_SUMMARY.md
+# STEP_BY_STEP_SETUP_GUIDE.md
+# VERIFICATION_CHECKLIST.md
+# generate_sparkle_keys.sh
+# generate_sparkle_keys.py
+# extract_public_key.sh
+
